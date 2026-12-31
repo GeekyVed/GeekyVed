@@ -1,17 +1,69 @@
-<a href="https://geekyved.github.io/GeekyVed/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/valley-morning.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/valley-dusk.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/flight-morning.gif">
-    <img alt="Play Moonflight, a little flying game over the river valley" src="assets/flight-dusk.gif" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/valley-morning.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/valley-dusk.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/flight-morning.gif">
+  <img alt="A little bird flies through glowing rings over the river valley" src="assets/flight-dusk.gif" width="100%">
+</picture>
 
 # Hi, I’m Vedant Singh
 
 I build apps and write code that runs other people’s code. I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
 
-[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved) · [Play Moonflight](https://geekyved.github.io/GeekyVed/)
+[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved)
+
+<details>
+<summary><strong>Play Moonflight</strong> · Guide the bird through three rings</summary>
+
+Flap to climb. Glide to descend. Pick a move for each ring.
+
+<img src="assets/ring-1.webp" width="360" alt="The first ring is above the bird.">
+
+<details name="ring-1">
+<summary>Flap ↑</summary>
+
+**1 / 3** · Through the first ring!
+
+<img src="assets/ring-2.webp" width="360" alt="The second ring is below the bird.">
+
+<details name="ring-2">
+<summary>Flap ↑</summary>
+
+You flew over the ring. Try the other move.
+
+</details>
+<details name="ring-2">
+<summary>Glide ↓</summary>
+
+**2 / 3** · One more to go.
+
+<img src="assets/ring-3.webp" width="360" alt="The last ring is just above the river, below the bird.">
+
+<details name="ring-3">
+<summary>Glide ↓</summary>
+
+**3 / 3** · You made it across the valley!
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-4.webp">
+  <img src="assets/celebrate.gif" width="360" alt="The bird celebrates with a shower of stars.">
+</picture>
+
+</details>
+<details name="ring-3">
+<summary>Flap ↑</summary>
+
+You climbed too early. Try the other move.
+
+</details>
+</details>
+</details>
+<details name="ring-1">
+<summary>Glide ↓</summary>
+
+You slipped under the ring. Try the other move.
+
+</details>
+</details>
 
 ## Projects
 
