@@ -9,38 +9,41 @@
 </p>
 
 <p align="center">
-  <a href="https://www.vedantsingh.in/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/geekyved/">LinkedIn</a> ·
-  <a href="https://x.com/xgeekyved">X</a> ·
-  <a href="https://hashnode.com/@geekyved">Hashnode</a> ·
-  <a href="https://medium.com/@geekyved">Medium</a>
+  <a href="https://www.vedantsingh.in/"><img src="assets/portrait.webp" width="38" alt="Portfolio"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/geekyved/"><img src="assets/linkedin.png" width="38" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/xgeekyved"><img src="assets/x.png" width="38" alt="X"></a>
+  &nbsp;&nbsp;
+  <a href="https://hashnode.com/@geekyved"><img src="assets/hashnode.png" width="38" alt="Hashnode"></a>
+  &nbsp;&nbsp;
+  <a href="https://medium.com/@geekyved"><img src="assets/medium.png" width="38" alt="Medium"></a>
 </p>
 
-<details>
-<summary><strong>Play Moonflight</strong> · Fly through three rings</summary>
+<details open>
+<summary><strong>Moonflight</strong> · Fly through three rings</summary>
+
+Pick **Flap ↑** to climb or **Glide ↓** to descend. Missed a ring? Try the other move.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/valley-morning.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/valley-dusk.webp">
-  <source media="(prefers-color-scheme: light)" srcset="assets/flight-morning.gif">
-  <img alt="A little bird flies through glowing rings over the river valley" src="assets/flight-dusk.gif" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-1.webp">
+  <img src="assets/ring-1.gif" width="360" alt="The first ring is above the bird.">
 </picture>
-
-Flap to climb. Glide to descend. Pick a move for each ring.
-
-<img src="assets/ring-1.webp" width="360" alt="The first ring is above the bird.">
 
 <details name="ring-1">
 <summary>Flap ↑</summary>
 
 **1 / 3** · Through the first ring!
 
-<img src="assets/ring-2.webp" width="360" alt="The second ring is below the bird.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-2.webp">
+  <img src="assets/ring-2.gif" width="360" alt="The second ring is below the bird.">
+</picture>
 
 <details name="ring-2">
 <summary>Flap ↑</summary>
 
-You flew over the ring. Try the other move.
+Too high! Try gliding.
 
 </details>
 <details name="ring-2">
@@ -48,12 +51,15 @@ You flew over the ring. Try the other move.
 
 **2 / 3** · One more to go.
 
-<img src="assets/ring-3.webp" width="360" alt="The last ring is just above the river, below the bird.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-3.webp">
+  <img src="assets/ring-3.gif" width="360" alt="The last ring is just above the river, below the bird.">
+</picture>
 
 <details name="ring-3">
 <summary>Glide ↓</summary>
 
-**3 / 3** · You made it across the valley!
+**3 / 3** · You made it across the valley! Refresh to play again.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-4.webp">
@@ -64,7 +70,7 @@ You flew over the ring. Try the other move.
 <details name="ring-3">
 <summary>Flap ↑</summary>
 
-You climbed too early. Try the other move.
+Too high! Glide toward the river.
 
 </details>
 </details>
@@ -72,7 +78,7 @@ You climbed too early. Try the other move.
 <details name="ring-1">
 <summary>Glide ↓</summary>
 
-You slipped under the ring. Try the other move.
+Too low! Flap towards the moon.
 
 </details>
 </details>
@@ -99,7 +105,6 @@ You slipped under the ring. Try the other move.
     <img src="assets/portfolio-dark.png" width="100%" alt="Visit Vedant Singh’s portfolio at vedantsingh.in">
   </picture>
 </a>
-
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/outro.png">
