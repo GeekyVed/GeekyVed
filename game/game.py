@@ -135,7 +135,7 @@ def render(state):
         f'<p align="center">{state["message"]}</p>',
         "",
         '<p align="center">Pick a square and submit the prefilled GitHub issue to vote.<br>',
-        "Each hour, X takes the most popular square and O replies. Ties are random.",
+        "Once a day, X takes the most popular square and O replies. Ties are random.",
         "The bot plays for X during quiet rounds.</p>",
     ])
     before, rest = README.read_text().split(START)

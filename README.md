@@ -71,7 +71,7 @@
 <p align="center">X opened at A1. O took the center. Where should X go next?</p>
 
 <p align="center">Pick a square and submit the prefilled GitHub issue to vote.<br>
-Each hour, X takes the most popular square and O replies. Ties are random.
+Once a day, X takes the most popular square and O replies. Ties are random.
 The bot plays for X during quiet rounds.</p>
 <!-- game:end -->
 
