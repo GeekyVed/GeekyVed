@@ -15,13 +15,28 @@ jobs:
   play:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Skip checkout between games when there are no open ballots
+        id: activity
+        shell: bash
+        run: |
+          board=$(gh api "repos/$GITHUB_REPOSITORY/contents/game/state.json?ref=main" \
+            -H 'Accept: application/vnd.github.raw+json' --jq .board)
+          if [[ "$board" == "........." ]]; then
+            count=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=1" --jq length)
+            if [[ "$count" == "0" ]]; then
+              echo "idle=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - uses: actions/checkout@v7
+        if: steps.activity.outputs.idle != 'true'
         with:
           ref: main
       - name: Count votes and publish the next move
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: steps.activity.outputs.idle != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
