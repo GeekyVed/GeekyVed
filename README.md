@@ -22,9 +22,12 @@
 
 ## Moonflight
 
-Fly through four rings. Each move takes you one step closer. **Flap** sends you up, and **Glide** lets gravity take over.
+Fly through four rings. **Flap** to climb or **Glide** to let gravity take over.
 
-![The bird is three moves away from the first ring.](game/boards/0-4-2.webp)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="game/boards/0-4-2.webp">
+  <img src="game/boards/0-4-2.gif" alt="The bird is three moves away from the first ring.">
+</picture>
 
 [<img src="game/flap.png" width="120" alt="Flap up">](game/turns/1-2-0.md) &nbsp; [<img src="game/glide.png" width="120" alt="Glide">](game/turns/1-5-3.md)
 
