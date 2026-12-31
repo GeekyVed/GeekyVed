@@ -1,18 +1,30 @@
 <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro.png">
+  <img src="assets/intro.gif" width="100%" alt="Vedant Singh">
+</picture>
+
+<p align="center">
+  I build apps and write code that runs other people’s code.<br>
+  I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
+</p>
+
+<p align="center">
+  <a href="https://www.vedantsingh.in/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/geekyved/">LinkedIn</a> ·
+  <a href="https://x.com/xgeekyved">X</a> ·
+  <a href="https://hashnode.com/@geekyved">Hashnode</a> ·
+  <a href="https://medium.com/@geekyved">Medium</a>
+</p>
+
+<details>
+<summary><strong>Play Moonflight</strong> · Fly through three rings</summary>
+
+<picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/valley-morning.webp">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/valley-dusk.webp">
   <source media="(prefers-color-scheme: light)" srcset="assets/flight-morning.gif">
   <img alt="A little bird flies through glowing rings over the river valley" src="assets/flight-dusk.gif" width="100%">
 </picture>
-
-# Hi, I’m Vedant Singh
-
-I build apps and write code that runs other people’s code. I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
-
-[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved) · [Hashnode](https://hashnode.com/@geekyved) · [Medium](https://medium.com/@geekyved)
-
-<details>
-<summary><strong>Play Moonflight</strong> · Guide the bird through three rings</summary>
 
 Flap to climb. Glide to descend. Pick a move for each ring.
 
@@ -67,22 +79,17 @@ You slipped under the ring. Try the other move.
 
 ## Projects
 
-### [HopeLang](https://github.com/GeekyVed/HopeLang)
+**[HopeLang](https://github.com/GeekyVed/HopeLang)** · A programming language and browser editor that over 1,700 students have used to write their first programs.
 
-I built a programming language and a browser editor so students can write and run their first programs without installing anything. More than 1,700 students have used it.
+**[Juno](https://github.com/GeekyVed/Juno)** · A ride-sharing app that matches students along the same route, tracks rides live, and splits fares.
 
-### [Juno](https://github.com/GeekyVed/Juno)
-
-Juno matches students headed in the same direction so they can share a ride and split the fare. I worked on live tracking and used Google Maps to shorten the wait for a match.
-
-### [dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)
-
-I wanted my API docs to live next to the code. This [Dart package](https://pub.dev/packages/dart_frog_swagger) turns annotations on Dart Frog handlers into an OpenAPI spec and serves Swagger UI at `/docs`.
-
+**[dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)** · A [Dart package](https://pub.dev/packages/dart_frog_swagger) that turns route annotations into an OpenAPI spec and serves Swagger UI at `/docs`.
 
 ## Skills
 
-<img src="assets/skills.png" width="396" alt="Flutter, Dart, Swift, Kotlin, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow, TypeScript, C++, Java, Git, GitHub, Postman, Bootstrap, Redux and Tailwind CSS">
+<p align="center">
+  <img src="assets/skills.png" width="396" alt="Flutter, Dart, Swift, Kotlin, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow, TypeScript, C++, Java, Git, GitHub, Postman, Bootstrap, Redux and Tailwind CSS">
+</p>
 
 ## [Portfolio ↗](https://www.vedantsingh.in/)
 
@@ -92,3 +99,9 @@ I wanted my API docs to live next to the code. This [Dart package](https://pub.d
     <img src="assets/portfolio-dark.png" width="100%" alt="Visit Vedant Singh’s portfolio at vedantsingh.in">
   </picture>
 </a>
+
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/outro.png">
+  <img src="assets/outro.gif" width="100%" alt="">
+</picture>
