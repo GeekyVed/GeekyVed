@@ -42,7 +42,7 @@ Fly through four rings. **Flap** to climb or **Glide** to let gravity take over.
 ## Skills
 
 <p align="center">
-  <img src="assets/skills.png" width="396" alt="Flutter, Dart, Swift, Kotlin, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow, TypeScript, C++, Java, Git, GitHub, Postman, Bootstrap, Redux and Tailwind CSS">
+  <img src="assets/skills.png" width="396" alt="Flutter, Dart, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow">
 </p>
 
 ## [Portfolio ↗](https://www.vedantsingh.in/)
