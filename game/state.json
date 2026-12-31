@@ -1,0 +1,10 @@
+{
+  "game": 1,
+  "board": "X...O....",
+  "score": {
+    "X": 0,
+    "O": 0,
+    "draw": 0
+  },
+  "message": "X opened at A1. O took the center. Where should X go next?"
+}

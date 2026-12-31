@@ -1,9 +1,0 @@
-{
-  "private": true,
-  "scripts": {
-    "build": "node build.cjs"
-  },
-  "devDependencies": {
-    "@napi-rs/canvas": "1.2.1"
-  }
-}

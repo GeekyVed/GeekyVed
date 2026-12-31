@@ -4,55 +4,65 @@
 </picture>
 
 <p align="center">
-  I build apps and write code that runs other people’s code.<br>
-  I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
+  I build mobile apps, design programming languages, and teach machines to read Wi-Fi signals.<br>
+  Down for a quick game? You’re on team X.
 </p>
 
 <p align="center">
-  <a href="https://www.vedantsingh.in/"><img src="assets/portrait.webp" width="38" alt="Portfolio"></a>
+  <a href="https://www.vedantsingh.in/"><img src="assets/portrait.webp" width="34" alt="Portfolio"></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/geekyved/"><img src="assets/linkedin.png" width="38" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/geekyved/"><img src="assets/linkedin.png" width="34" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/xgeekyved"><img src="assets/x.png" width="38" alt="X"></a>
+  <a href="https://x.com/xgeekyved"><img src="assets/x.png" width="34" alt="X"></a>
   &nbsp;&nbsp;
-  <a href="https://hashnode.com/@geekyved"><img src="assets/hashnode.png" width="38" alt="Hashnode"></a>
+  <a href="https://hashnode.com/@geekyved"><img src="assets/hashnode.png" width="34" alt="Hashnode"></a>
   &nbsp;&nbsp;
-  <a href="https://medium.com/@geekyved"><img src="assets/medium.png" width="38" alt="Medium"></a>
+  <a href="https://medium.com/@geekyved"><img src="assets/medium.png" width="34" alt="Medium"></a>
 </p>
 
-## Moonflight
+## What I build
 
-Fly through four rings. **Flap** to climb or **Glide** to let gravity take over.
+**[HopeLang](https://github.com/GeekyVed/HopeLang)** · I built a programming language and browser editor that more than 1,700 students have used to write their first programs.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="game/boards/0-4-2.webp">
-  <img src="game/boards/0-4-2.gif" alt="The bird is three moves away from the first ring.">
-</picture>
+**[Juno](https://github.com/GeekyVed/Juno)** · A ride-sharing app that matches students on the same route, tracks rides in real time, and splits fares.
 
-[<img src="game/flap.png" width="120" alt="Flap up">](game/turns/1-2-0.md) &nbsp; [<img src="game/glide.png" width="120" alt="Glide">](game/turns/1-5-3.md)
+**[dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)** · My [Dart package](https://pub.dev/packages/dart_frog_swagger) turns route annotations into an OpenAPI spec and serves Swagger UI at `/docs`.
 
-## Projects
-
-**[HopeLang](https://github.com/GeekyVed/HopeLang)** · A programming language and browser editor that over 1,700 students have used to write their first programs.
-
-**[Juno](https://github.com/GeekyVed/Juno)** · A ride-sharing app that matches students along the same route, tracks rides live, and splits fares.
-
-**[dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)** · A [Dart package](https://pub.dev/packages/dart_frog_swagger) that turns route annotations into an OpenAPI spec and serves Swagger UI at `/docs`.
-
-## Skills
+## Tools I use
 
 <p align="center">
-  <img src="assets/skills.png" width="396" alt="Flutter, Dart, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow">
+  <img src="assets/skills.png" width="400" alt="Flutter, Dart, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow">
 </p>
 
-## [Portfolio ↗](https://www.vedantsingh.in/)
+## Tic-tac-toe
 
-<a href="https://www.vedantsingh.in/">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
-    <img src="assets/portfolio-dark.png" width="100%" alt="Visit Vedant Singh’s portfolio at vedantsingh.in">
-  </picture>
-</a>
+<!-- game:start -->
+<p align="center"><b>Game 1</b> · Team X 0 · Bot O 0 · Draws 0</p>
+
+<table align="center">
+  <tr>
+    <td width="76" height="54" align="center"><img src="assets/mark-x.png" width="28" alt="A1 X"></td>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A2</b></a></td>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A3</b></a></td>
+  </tr>
+  <tr>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B1</b></a></td>
+    <td width="76" height="54" align="center"><img src="assets/mark-o.png" width="28" alt="B2 O"></td>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B3</b></a></td>
+  </tr>
+  <tr>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C1</b></a></td>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C2</b></a></td>
+    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C3</b></a></td>
+  </tr>
+</table>
+
+<p align="center">X opened at A1. O took the center. Where should X go next?</p>
+
+<p align="center">Pick a square and submit the prefilled GitHub issue to vote.<br>
+Each hour, X takes the most popular square and O replies. Ties are random.
+The bot plays for X during quiet rounds.</p>
+<!-- game:end -->
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/outro.png">
