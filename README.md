@@ -1,56 +1,28 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=120&section=header" alt="header"/> 
+<a href="https://geekyved.github.io/GeekyVed/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="docs/valley-morning.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/valley-dusk.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/flight-morning.gif">
+    <img alt="Play Moonflight, a little flying game over the river valley" src="assets/flight-dusk.gif" width="100%">
+  </picture>
+</a>
 
-<a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4500&pause=500&color=D9BED1&width=435&lines=Hello%2C+it's+Vedant;Software+Developer" alt="Software Developer"/>
-</a> 
+# Hi, I’m Vedant Singh
 
-### My mission
-I am Vedant Singh Chauhan, a passionate problem-solver who thrives on creating innovative solutions that seamlessly blend technology and user experience. With a strong focus on Artificial Intelligence and Mobile Development, I love working on impactful projects that push boundaries, from engineering immersive, cross-platform mobile apps to designing custom programming languages and intelligent AI-driven tools. Driven by curiosity and a relentless pursuit of excellence, I strive to craft meaningful, efficient, and transformative technology solutions.
+I build apps and write code that runs other people’s code. I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
 
-### Main skills
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,github,git,mongodb,mysql,firebase,nodejs,express,react,threejs,html,css,js,bootstrap,redux,tailwind,cpp,java,typescript,postman,aws,python,graphql,tensorflow)](https://skillicons.dev)
+[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved) · [Play Moonflight](https://geekyved.github.io/GeekyVed/)
 
-### Latest on X (Twitter)
-I share insights, resources, and updates about my projects, learning journey, and more. Check out my latest posts over on X!
+## Projects
 
-<a target="_blank" href="https://x.com/xgeekyved">
-  <img src="assets/post.png" alt="Latest Tweet" width="50%" />
-</a> 
+### [HopeLang](https://github.com/GeekyVed/HopeLang)
 
-<!-- ### Writing & Publications
-When I'm not writing code, I'm usually writing about it! I regularly publish deep dives into tech, engineering challenges, and my personal thoughts on the future of AI and quantum computing. 
+I built a programming language and a browser editor so students can write and run their first programs without installing anything. More than 1,700 students have used it.
 
-Grab a coffee and check out my latest article<br>
-  <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@geekyved/0">
-    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@geekyved/0" alt="Latest Article">
-  </a>
-<br> -->
+### [Juno](https://github.com/GeekyVed/Juno)
 
+Juno matches students headed in the same direction so they can share a ride and split the fare. I worked on live tracking and used Google Maps to shorten the wait for a match.
 
-<!-- ### GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=geekyved&layout=compact&theme=dracula" alt="Top Languages" />
-</div>
-<br/> -->
+### [dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)
 
-### Connect with me!
-<div style="display: flex; gap: 15px; align-items: center;">
-    <a href="https://www.vedantsingh.in" target="_blank">
-        <img src="https://skillicons.dev/icons?i=vuetify" alt="Portfolio Website" height="40" />
-    </a>
-    <a href="https://www.linkedin.com/in/geekyved/" target="_blank">
-        <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" />
-    </a>
-    <a href="https://x.com/xgeekyved" target="_blank">
-        <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter/X" height="40" />
-    </a>
-    <a href="https://hashnode.com/@geekyved" target="_blank">
-        <img src="https://github.com/user-attachments/assets/172bc424-569a-4522-a787-97f4cd5a685d" alt="HashNode" height="50" />
-    </a>
-    <a href="https://medium.com/@geekyved" target="_blank">
-        <img src="https://github.com/user-attachments/assets/33da1818-a750-4e4b-a09a-9c8b1c4e9338" alt="Medium" height="50" />
-    </a>
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=D9BED1&height=100&section=footer" alt="footer"/>
-
+I wanted my API docs to live next to the code. This [Dart package](https://pub.dev/packages/dart_frog_swagger) turns annotations on Dart Frog handlers into an OpenAPI spec and serves Swagger UI at `/docs`.
