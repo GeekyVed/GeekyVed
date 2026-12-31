@@ -9,7 +9,7 @@
 
 I build apps and write code that runs other people’s code. I’ve also spent a surprising amount of time figuring out how Wi-Fi can tell if you’re walking.
 
-[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved)
+[Portfolio](https://www.vedantsingh.in/) · [LinkedIn](https://www.linkedin.com/in/geekyved/) · [X](https://x.com/xgeekyved) · [Hashnode](https://hashnode.com/@geekyved) · [Medium](https://medium.com/@geekyved)
 
 <details>
 <summary><strong>Play Moonflight</strong> · Guide the bird through three rings</summary>
@@ -78,3 +78,17 @@ Juno matches students headed in the same direction so they can share a ride and 
 ### [dart_frog_swagger](https://github.com/GeekyVed/dart_frog_swagger)
 
 I wanted my API docs to live next to the code. This [Dart package](https://pub.dev/packages/dart_frog_swagger) turns annotations on Dart Frog handlers into an OpenAPI spec and serves Swagger UI at `/docs`.
+
+
+## Skills
+
+<img src="assets/skills.png" width="396" alt="Flutter, Dart, Swift, Kotlin, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow, TypeScript, C++, Java, Git, GitHub, Postman, Bootstrap, Redux and Tailwind CSS">
+
+## [Portfolio ↗](https://www.vedantsingh.in/)
+
+<a href="https://www.vedantsingh.in/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.png">
+    <img src="assets/portfolio-dark.png" width="100%" alt="Visit Vedant Singh’s portfolio at vedantsingh.in">
+  </picture>
+</a>
