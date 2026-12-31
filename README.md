@@ -9,15 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.vedantsingh.in/"><img src="assets/portrait.webp" width="34" alt="Portfolio"></a>
+  <a href="https://www.vedantsingh.in/"><img src="assets/portrait.webp" width="38" alt="Portfolio"></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/geekyved/"><img src="assets/linkedin.png" width="34" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/geekyved/"><img src="assets/linkedin.png" width="32" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/xgeekyved"><img src="assets/x.png" width="34" alt="X"></a>
+  <a href="https://x.com/xgeekyved"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/x-dark.png"><img src="assets/x.png" width="32" alt="X"></picture></a>
   &nbsp;&nbsp;
-  <a href="https://hashnode.com/@geekyved"><img src="assets/hashnode.png" width="34" alt="Hashnode"></a>
+  <a href="https://hashnode.com/@geekyved"><img src="assets/hashnode.png" width="32" alt="Hashnode"></a>
   &nbsp;&nbsp;
-  <a href="https://medium.com/@geekyved"><img src="assets/medium.png" width="34" alt="Medium"></a>
+  <a href="https://medium.com/@geekyved"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/medium-dark.png"><img src="assets/medium.png" width="36" alt="Medium"></picture></a>
 </p>
 
 ## What I build
@@ -31,7 +31,10 @@
 ## Tools I use
 
 <p align="center">
-  <img src="assets/skills.png" width="400" alt="Flutter, Dart, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.png">
+    <img src="assets/skills.png" width="450" alt="Flutter, Dart, React, Three.js, HTML, CSS, JavaScript, Node.js, Express, GraphQL, MongoDB, MySQL, Firebase, AWS, Python, TensorFlow">
+  </picture>
 </p>
 
 ## Tic-tac-toe
