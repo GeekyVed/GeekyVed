@@ -20,68 +20,13 @@
   <a href="https://medium.com/@geekyved"><img src="assets/medium.png" width="38" alt="Medium"></a>
 </p>
 
-<details open>
-<summary><strong>Moonflight</strong> · Fly through three rings</summary>
+## Moonflight
 
-Pick **Flap ↑** to climb or **Glide ↓** to descend. Missed a ring? Try the other move.
+Fly through four rings. Each move takes you one step closer. **Flap** sends you up, and **Glide** lets gravity take over.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-1.webp">
-  <img src="assets/ring-1.gif" width="360" alt="The first ring is above the bird.">
-</picture>
+![The bird is three moves away from the first ring.](game/boards/0-4-2.webp)
 
-<details name="ring-1">
-<summary>Flap ↑</summary>
-
-**1 / 3** · Through the first ring!
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-2.webp">
-  <img src="assets/ring-2.gif" width="360" alt="The second ring is below the bird.">
-</picture>
-
-<details name="ring-2">
-<summary>Flap ↑</summary>
-
-Too high! Try gliding.
-
-</details>
-<details name="ring-2">
-<summary>Glide ↓</summary>
-
-**2 / 3** · One more to go.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-3.webp">
-  <img src="assets/ring-3.gif" width="360" alt="The last ring is just above the river, below the bird.">
-</picture>
-
-<details name="ring-3">
-<summary>Glide ↓</summary>
-
-**3 / 3** · You made it across the valley! Refresh to play again.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ring-4.webp">
-  <img src="assets/celebrate.gif" width="360" alt="The bird celebrates with a shower of stars.">
-</picture>
-
-</details>
-<details name="ring-3">
-<summary>Flap ↑</summary>
-
-Too high! Glide toward the river.
-
-</details>
-</details>
-</details>
-<details name="ring-1">
-<summary>Glide ↓</summary>
-
-Too low! Flap towards the moon.
-
-</details>
-</details>
+[<img src="game/flap.png" width="120" alt="Flap up">](game/turns/1-2-0.md) &nbsp; [<img src="game/glide.png" width="120" alt="Glide">](game/turns/1-5-3.md)
 
 ## Projects
 
