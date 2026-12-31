@@ -39,29 +39,33 @@
 ## Tic-tac-toe
 
 <!-- game:start -->
-<p align="center">
-  <img src="assets/mark-x.png" width="26" alt="X"> &nbsp; <b>You + crowd</b>
-  &nbsp; <b>0 – 0</b> &nbsp;
-  <b>Bot</b> &nbsp; <img src="assets/mark-o.png" width="26" alt="O"><br>
-  <sub>Game 1 · 0 draws</sub>
-</p>
+<p align="center"><b>Game 1</b> · 0 draws</p>
 
 <table align="center">
-  <tr>
-    <td width="76" height="54" align="center"><img src="assets/mark-x.png" width="28" alt="A1 X"></td>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A2</b></a></td>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A3</b></a></td>
-  </tr>
-  <tr>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B1</b></a></td>
-    <td width="76" height="54" align="center"><img src="assets/mark-o.png" width="28" alt="B2 O"></td>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B3</b></a></td>
-  </tr>
-  <tr>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C1</b></a></td>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C2</b></a></td>
-    <td width="76" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C3</b></a></td>
-  </tr>
+  <thead>
+    <tr>
+      <th width="64" align="center"><img src="assets/mark-x.png" width="26" alt="X"><br>Crowd</th>
+      <th width="64" align="center">0 – 0<br>Wins</th>
+      <th width="64" align="center"><img src="assets/mark-o.png" width="26" alt="O"><br>Bot</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="64" height="54" align="center"><img src="assets/mark-x.png" width="28" alt="A1 X"></td>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A2</b></a></td>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+A3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>A3</b></a></td>
+    </tr>
+    <tr>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B1</b></a></td>
+      <td width="64" height="54" align="center"><img src="assets/mark-o.png" width="28" alt="B2 O"></td>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+B3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>B3</b></a></td>
+    </tr>
+    <tr>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C1&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C1</b></a></td>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C2&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C2</b></a></td>
+      <td width="64" height="54" align="center"><a href="https://github.com/GeekyVed/GeekyVed/issues/new?title=Tic-tac-toe+%C2%B7+game+1+%C2%B7+turn+2+%C2%B7+C3&amp;body=My+vote+for+team+X+in+GeekyVed%27s+profile+game."><b>C3</b></a></td>
+    </tr>
+  </tbody>
 </table>
 
 <p align="center">X opened at A1. O took the center. Where should X go next?</p>

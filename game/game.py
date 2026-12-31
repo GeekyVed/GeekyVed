@@ -106,26 +106,30 @@ def render(state):
     score = state["score"]
     draws = "draw" if score["draw"] == 1 else "draws"
     lines = [
-        '<p align="center">',
-        '  <img src="assets/mark-x.png" width="26" alt="X"> &nbsp; <b>You + crowd</b>',
-        f'  &nbsp; <b>{score["X"]} – {score["O"]}</b> &nbsp;',
-        '  <b>Bot</b> &nbsp; <img src="assets/mark-o.png" width="26" alt="O"><br>',
-        f'  <sub>Game {state["game"]} · {score["draw"]} {draws}</sub>',
-        '</p>',
+        f'<p align="center"><b>Game {state["game"]}</b> · {score["draw"]} {draws}</p>',
         "",
         '<table align="center">',
+        '  <thead>',
+        '    <tr>',
+        '      <th width="64" align="center"><img src="assets/mark-x.png" width="26" alt="X"><br>Crowd</th>',
+        f'      <th width="64" align="center">{score["X"]} – {score["O"]}<br>Wins</th>',
+        '      <th width="64" align="center"><img src="assets/mark-o.png" width="26" alt="O"><br>Bot</th>',
+        '    </tr>',
+        '  </thead>',
+        '  <tbody>',
     ]
     for row in range(0, 9, 3):
-        lines.append("  <tr>")
+        lines.append("    <tr>")
         for i in range(row, row + 3):
             cell, mark = CELLS[i], state["board"][i]
             if mark == ".":
                 content = f'<a href="{vote_link(state, cell)}"><b>{cell}</b></a>'
             else:
                 content = f'<img src="assets/mark-{mark.lower()}.png" width="28" alt="{cell} {mark}">'
-            lines.append(f'    <td width="76" height="54" align="center">{content}</td>')
-        lines.append("  </tr>")
+            lines.append(f'      <td width="64" height="54" align="center">{content}</td>')
+        lines.append("    </tr>")
     lines.extend([
+        "  </tbody>",
         "</table>",
         "",
         f'<p align="center">{state["message"]}</p>',
