@@ -104,8 +104,14 @@ def play(state, votes):
 
 def render(state):
     score = state["score"]
+    draws = "draw" if score["draw"] == 1 else "draws"
     lines = [
-        f'<p align="center"><b>Game {state["game"]}</b> · Team X {score["X"]} · Bot O {score["O"]} · Draws {score["draw"]}</p>',
+        '<p align="center">',
+        '  <img src="assets/mark-x.png" width="26" alt="X"> &nbsp; <b>You + crowd</b>',
+        f'  &nbsp; <b>{score["X"]} – {score["O"]}</b> &nbsp;',
+        '  <b>Bot</b> &nbsp; <img src="assets/mark-o.png" width="26" alt="O"><br>',
+        f'  <sub>Game {state["game"]} · {score["draw"]} {draws}</sub>',
+        '</p>',
         "",
         '<table align="center">',
     ]

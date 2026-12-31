@@ -4,8 +4,7 @@
 </picture>
 
 <p align="center">
-  I build mobile apps, design programming languages, and teach machines to read Wi-Fi signals.<br>
-  Down for a quick game? You’re on team X.
+  I build mobile apps, design programming languages, and teach machines to read Wi-Fi signals.
 </p>
 
 <p align="center">
@@ -40,7 +39,12 @@
 ## Tic-tac-toe
 
 <!-- game:start -->
-<p align="center"><b>Game 1</b> · Team X 0 · Bot O 0 · Draws 0</p>
+<p align="center">
+  <img src="assets/mark-x.png" width="26" alt="X"> &nbsp; <b>You + crowd</b>
+  &nbsp; <b>0 – 0</b> &nbsp;
+  <b>Bot</b> &nbsp; <img src="assets/mark-o.png" width="26" alt="O"><br>
+  <sub>Game 1 · 0 draws</sub>
+</p>
 
 <table align="center">
   <tr>
